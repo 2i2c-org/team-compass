@@ -9,7 +9,7 @@ The community facing guide for events is available at https://docs.2i2c.org/admi
 
 ## Process for handing over event technical context
 
-Event requests come in as support tickets and are then turned into actionable GitHub issues, tracked in our planning board. The process is described in more details in the [support guide](https://compass.2i2c.org/services/technical-support/process/#overview-of-the-support-process).
+Event requests come in as support tickets and are then turned into actionable GitHub issues, tracked in our planning board. The process is described, in more detail, in the [support guide](https://compass.2i2c.org/services/technical-support/process/#overview-of-the-support-process).
 
 ```{important}
 From this point on, the GitHub issue becomes the single source of technical context.
