@@ -209,6 +209,7 @@ project:
       - file: services/interactive-computing/budget-alerts.md
       - file: services/interactive-computing/showcase-hub.md
       - file: services/interactive-computing/incidents/index.md
+      - file: services/interactive-computing/events-exams-workshops.md
         children:
         - file: services/interactive-computing/incidents/before-incident.md
         - file: services/interactive-computing/incidents/process.md
